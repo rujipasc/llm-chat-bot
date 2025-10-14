@@ -95,6 +95,7 @@ export class ChatService {
       'peoplecare',
       'ฝ่ายบุคคล',
       'ทรัพยากรบุคคล',
+      'ลาพักร้อน',
     ];
 
     const hasEn = en.some((k) => q.includes(k));
@@ -208,7 +209,6 @@ Don’t worry, PEOPLE CARE will take good care of you 😉`;
 
     return `Employee ${employeeId} has ${pieces.join('. ')}.`;
   }
-  
 
   async ask(question: string, employeeId?: string): Promise<string> {
     const lang = this.isThai(question) ? 'Thai' : 'English';
